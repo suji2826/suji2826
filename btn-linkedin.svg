@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="56" viewBox="0 0 210 56" role="img" aria-label="LinkedIn">
+  <defs>
+    <linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#0284c7"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+    <linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="c"><rect x="3" y="3" width="204" height="50" rx="25.0"/></clipPath>
+  </defs>
+  <style>
+    .sh { animation: sh 3.2s ease-in-out infinite; }
+    @keyframes sh { 0% { transform: translateX(-120px) skewX(-20deg) } 55%,100% { transform: translateX(270px) skewX(-20deg) } }
+    .ic { animation: ic 2.4s ease-in-out infinite; }
+    @keyframes ic { 0%,100% { transform: translate(34px,28px) scale(1) } 50% { transform: translate(34px,28px) scale(1.12) } }
+    .l { font: 800 17px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #fff; letter-spacing: .5px; }
+  </style>
+  <rect x="3" y="3" width="204" height="50" rx="25.0" fill="url(#b)"/>
+  <g clip-path="url(#c)"><rect width="70" height="56" fill="url(#s)" class="sh"/></g>
+  <g class="ic"><rect x="-13" y="-13" width="26" height="26" rx="6" fill="#fff"/><text x="0" y="6" text-anchor="middle" style="font:900 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif" fill="#0284c7">in</text></g>
+  <text x="62" y="34" class="l">LinkedIn</text>
+</svg>

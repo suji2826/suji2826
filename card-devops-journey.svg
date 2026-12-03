@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="250" viewBox="0 0 480 250" role="img" aria-label="DevOps Journey">
+  <defs>
+    <linearGradient id="brd" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="480" y2="250">
+      <stop offset="0" stop-color="#0ea5e9"/><stop offset=".5" stop-color="#e0f2fe"/><stop offset="1" stop-color="#38bdf8"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" values="0 240.0 125.0;360 240.0 125.0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#e0f2fe" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="tg" x1="0" x2="1"><stop offset="0" stop-color="#0284c7"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+    <clipPath id="cl"><rect x="4" y="4" width="472" height="242" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .t { font: 800 25px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: url(#tg); }
+    .tag { font: 800 11px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 2px; fill: #0ea5e9; }
+    .d { font: 500 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #075985; }
+    .chip { font: 700 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #0369a1; text-anchor: middle; }
+    .shine { animation: shine 5s ease-in-out infinite; }
+    @keyframes shine { 0% { transform: translateX(-300px) skewX(-20deg) } 60%,100% { transform: translateX(680px) skewX(-20deg) } }
+    .in { opacity: 0; animation: in .7s .2s ease-out forwards; }
+    @keyframes in { from { opacity:0; transform: translateY(12px) } to { opacity:1; transform: none } }
+    .cur { animation: bl 1s steps(1) infinite; } @keyframes bl { 50% { opacity: 0 } }
+  </style>
+  <rect x="4" y="4" width="472" height="242" rx="20" fill="#ffffff"/>
+  <g clip-path="url(#cl)">
+    <circle cx="440" cy="40" r="90" fill="#f0f9ff"/>
+    <rect x="0" y="0" width="120" height="250" fill="url(#sh)" class="shine"/>
+  </g>
+  <rect x="4" y="4" width="472" height="242" rx="20" fill="none" stroke="url(#brd)" stroke-width="3"/>
+  <g class="in">
+    <text x="28" y="46" class="tag">LEARNING IN PUBLIC</text>
+    <text x="28" y="82" class="t">DevOps Journey</text>
+    <text x="28" y="122" class="d">One folder per tool, real screenshots as</text><text x="28" y="146" class="d">proof — Linux, Git, CI/CD and beyond.</text>
+    <g transform="translate(28 200)"><rect width="58" height="28" rx="14" fill="#f0f9ff" stroke="#bae6fd"/><text x="29.0" y="19" class="chip">Linux</text></g><g transform="translate(94 200)"><rect width="50" height="28" rx="14" fill="#f0f9ff" stroke="#bae6fd"/><text x="25.0" y="19" class="chip">Bash</text></g><g transform="translate(152 200)"><rect width="42" height="28" rx="14" fill="#f0f9ff" stroke="#bae6fd"/><text x="21.0" y="19" class="chip">Git</text></g><g transform="translate(202 200)"><rect width="58" height="28" rx="14" fill="#f0f9ff" stroke="#bae6fd"/><text x="29.0" y="19" class="chip">CI/CD</text></g>
+  </g>
+  <g transform="translate(418 58)"><rect x="-27" y="-20" width="54" height="40" rx="7" fill="#0ea5e9"/><path d="M-17 -6 L-9 0 L-17 6" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="-5" y="4" width="14" height="3.5" rx="1.5" fill="#fff" class="cur"/></g>
+</svg>

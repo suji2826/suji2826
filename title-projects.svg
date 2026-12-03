@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="90" viewBox="0 0 900 90" role="img" aria-label="Featured Work">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0ea5e9"/><stop offset="1" stop-color="#7dd3fc"/></linearGradient>
+    <linearGradient id="ln" gradientUnits="userSpaceOnUse" x1="0" x2="420">
+      <stop offset="0" stop-color="#0ea5e9"/><stop offset=".5" stop-color="#7dd3fc"/><stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .t { font: 800 34px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: url(#g); opacity:0; animation: in .8s .1s ease-out forwards; }
+    .s { font: 600 15px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #0ea5e9; letter-spacing: 3px; opacity:0; animation: in .8s .35s ease-out forwards; }
+    @keyframes in { from { opacity:0; transform: translateX(-16px) } to { opacity:1; transform: translateX(0) } }
+    .ln { stroke-dasharray: 440; stroke-dashoffset: 440; animation: draw 1.4s .4s cubic-bezier(.2,.8,.2,1) forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0 } }
+    .dot { animation: run 3s 1.6s ease-in-out infinite; opacity:0 }
+    @keyframes run { 0% { transform: translateX(0); opacity:0 } 10% { opacity:1 } 90% { opacity:1 } 100% { transform: translateX(400px); opacity:0 } }
+    .ic { transform-box: fill-box; transform-origin: center; animation: spin 10s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg) } }
+  </style>
+  <g transform="translate(26 36)">
+    <circle r="22" fill="#e0f2fe"/>
+    <circle r="22" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 6" class="ic"/>
+    <g fill="#0284c7"><path d="M0 -13 C7 -7 7 3 4 9 H-4 C-7 3 -7 -7 0 -13 Z"/><circle cy="-3" r="2.5" fill="#e0f2fe"/><path d="M-4 9 L-8 13 L-6 6 Z M4 9 L8 13 L6 6 Z"/></g>
+  </g>
+  <text x="64" y="40" class="t">Featured Work</text>
+  <text x="66" y="66" class="s">PROJECTS · HACKATHONS · OPEN SOURCE</text>
+  <path d="M66 80 H 486" stroke="url(#ln)" stroke-width="4" stroke-linecap="round" class="ln"/>
+  <circle cx="70" cy="80" r="5" fill="#fff" stroke="#0ea5e9" stroke-width="2" class="dot"/>
+</svg>

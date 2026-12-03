@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-label="DevOps learning roadmap">
+  <defs>
+    <radialGradient id="node" cx=".35" cy=".3"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#0284c7"/></radialGradient>
+    <linearGradient id="prog" x1="0" x2="1"><stop offset="0" stop-color="#0284c7"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <path id="track" d="M70 140 H930"/>
+  </defs>
+  <style>
+    .lab { font: 700 16px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; text-anchor: middle; }
+    .dn { fill: #0369a1; } .now { fill: #0284c7; } .nx { fill: #38bdf8; }
+    .st { font: 800 10px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 2px; text-anchor: middle; fill: #0ea5e9; }
+    .nowt { fill: #0284c7; animation: blink 1.4s ease-in-out infinite; }
+    .nxt { fill: #7dd3fc; }
+    @keyframes blink { 50% { opacity: .3 } }
+    .pop { opacity: 0; transform: scale(.4); animation: pop .6s cubic-bezier(.3,1.6,.5,1) forwards; }
+    @keyframes pop { to { opacity:1; transform: scale(1) } }
+    .tick { stroke-dasharray: 32; stroke-dashoffset: 32; animation: draw .5s ease-out forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0 } }
+    .ring { transform-box: fill-box; transform-origin: center; animation: ring 2s ease-out infinite; }
+    @keyframes ring { from { transform: scale(1); opacity: .9 } to { transform: scale(1.9); opacity: 0 } }
+    .spin { transform-box: fill-box; transform-origin: center; animation: spin 1.6s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg) } }
+    .beat { transform-box: fill-box; transform-origin: center; animation: beat 1.2s ease-in-out infinite; }
+    @keyframes beat { 50% { transform: scale(.6) } }
+    .prog { stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: fill 2s .3s cubic-bezier(.2,.8,.2,1) forwards; }
+    @keyframes fill { to { stroke-dashoffset: 631 } }
+    .flow { stroke-dasharray: 4 14; animation: flow 1s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -18 } }
+    .h { font: 800 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 4px; fill: #0ea5e9; }
+    .pct { font: 800 13px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #0284c7; }
+  </style>
+  <rect x="2" y="2" width="996" height="266" rx="22" fill="#ffffff" stroke="#e0f2fe" stroke-width="3"/>
+  <text x="34" y="44" class="h">MY DEVOPS ROADMAP</text>
+  <g transform="translate(770 30)">
+    <rect width="196" height="12" rx="6" fill="#e0f2fe"/>
+    <rect width="0" height="12" rx="6" fill="url(#prog)"><animate attributeName="width" from="0" to="86" dur="2s" begin="0.3s" fill="freeze" calcMode="spline" keySplines=".2 .8 .2 1"/></rect>
+    <text x="0" y="34" class="pct">3 of 8 tools mastered</text>
+  </g>
+  <line x1="70" y1="140" x2="930" y2="140" stroke="#e0f2fe" stroke-width="8" stroke-linecap="round"/>
+  <line x1="70" y1="140" x2="930" y2="140" stroke="#7dd3fc" stroke-width="2" class="flow"/>
+  <line x1="70" y1="140" x2="1070" y2="140" stroke="url(#prog)" stroke-width="8" stroke-linecap="round" class="prog"/>
+  <circle r="6" fill="#fff" stroke="#0ea5e9" stroke-width="3" filter="url(#glow)">
+    <animateMotion dur="3.5s" repeatCount="indefinite" path="M70 140 H439" keyPoints="0;1" keyTimes="0;1" calcMode="linear"/>
+    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.85;1" dur="3.5s" repeatCount="indefinite"/>
+  </circle>
+  <g transform="translate(70 140)"><g class="pop" style="animation-delay:0.30s"><circle r="26" fill="url(#node)"/><path d="M-10 0 L-3 8 L11 -8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" class="tick" style="animation-delay:0.7s"/><text y="58" class="lab dn">Linux</text><text y="78" class="st">DONE</text></g></g><g transform="translate(193 140)"><g class="pop" style="animation-delay:0.48s"><circle r="26" fill="url(#node)"/><path d="M-10 0 L-3 8 L11 -8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" class="tick" style="animation-delay:0.88s"/><text y="58" class="lab dn">Bash</text><text y="78" class="st">DONE</text></g></g><g transform="translate(316 140)"><g class="pop" style="animation-delay:0.66s"><circle r="26" fill="url(#node)"/><path d="M-10 0 L-3 8 L11 -8" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" class="tick" style="animation-delay:1.06s"/><text y="58" class="lab dn">Git &amp; GitHub</text><text y="78" class="st">DONE</text></g></g><g transform="translate(439 140)"><g class="pop" style="animation-delay:0.84s"><circle r="26" fill="none" stroke="#38bdf8" stroke-width="3" class="ring"/><circle r="26" fill="none" stroke="#7dd3fc" stroke-width="3" class="ring" style="animation-delay:1s"/><circle r="24" fill="#fff" stroke="#0ea5e9" stroke-width="4"/><circle r="24" fill="none" stroke="#0ea5e9" stroke-width="4" stroke-dasharray="20 131" class="spin"/><circle r="8" fill="#0ea5e9" class="beat"/><text y="58" class="lab now">CI/CD</text><text y="78" class="st nowt">IN PROGRESS</text></g></g><g transform="translate(561 140)"><g class="pop" style="animation-delay:1.02s"><circle r="24" fill="#fff" stroke="#7dd3fc" stroke-width="3" stroke-dasharray="5 5"/><circle r="6" fill="#bae6fd"/><text y="58" class="lab nx">Docker</text><text y="78" class="st nxt">UP NEXT</text></g></g><g transform="translate(684 140)"><g class="pop" style="animation-delay:1.20s"><circle r="24" fill="#fff" stroke="#7dd3fc" stroke-width="3" stroke-dasharray="5 5"/><circle r="6" fill="#bae6fd"/><text y="58" class="lab nx">Kubernetes</text><text y="78" class="st nxt">UP NEXT</text></g></g><g transform="translate(807 140)"><g class="pop" style="animation-delay:1.38s"><circle r="24" fill="#fff" stroke="#7dd3fc" stroke-width="3" stroke-dasharray="5 5"/><circle r="6" fill="#bae6fd"/><text y="58" class="lab nx">Terraform</text><text y="78" class="st nxt">UP NEXT</text></g></g><g transform="translate(930 140)"><g class="pop" style="animation-delay:1.56s"><circle r="24" fill="#fff" stroke="#7dd3fc" stroke-width="3" stroke-dasharray="5 5"/><circle r="6" fill="#bae6fd"/><text y="58" class="lab nx">AWS</text><text y="78" class="st nxt">UP NEXT</text></g></g>
+</svg>

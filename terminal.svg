@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-label="About Sujitha — terminal">
+  <defs>
+    <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#0ea5e9"/><stop offset="1" stop-color="#7dd3fc"/></linearGradient>
+    <linearGradient id="brd" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="470">
+      <stop offset="0" stop-color="#38bdf8"/><stop offset=".5" stop-color="#e0f2fe"/><stop offset="1" stop-color="#0ea5e9"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" values="0 500.0 235.0;360 500.0 235.0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0ea5e9" flood-opacity=".25"/></filter>
+  </defs>
+  <style>
+    .p { font: 700 18px 'Cascadia Code', Consolas, 'SF Mono', 'Courier New', monospace; fill: #0ea5e9; }
+    .cmd { font: 700 18px 'Cascadia Code', Consolas, 'SF Mono', 'Courier New', monospace; fill: #0c4a6e; }
+    .out { font: 500 17px 'Cascadia Code', Consolas, 'SF Mono', 'Courier New', monospace; fill: #0369a1; }
+    .ok { fill: #0ea5e9; font-weight: 800; }
+    .goal { font: 800 19px 'Cascadia Code', Consolas, 'SF Mono', 'Courier New', monospace; fill: #0284c7; }
+    .arrow { fill: #38bdf8; }
+    .ttl { font: 600 14px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #fff; letter-spacing: 1px; }
+    .cur { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0 } }
+  </style>
+  <g filter="url(#sh)">
+    <rect x="10" y="6" width="980" height="442" rx="18" fill="#ffffff"/>
+  </g>
+  <rect x="10" y="6" width="980" height="442" rx="18" fill="none" stroke="url(#brd)" stroke-width="3"/>
+  <path d="M10 24 a18 18 0 0 1 18 -18 H972 a18 18 0 0 1 18 18 V46 H10 Z" fill="url(#bar)"/>
+  <circle cx="38" cy="26" r="7" fill="#fff"/><circle cx="60" cy="26" r="7" fill="#fff" opacity=".75"/><circle cx="82" cy="26" r="7" fill="#fff" opacity=".5"/>
+  <text x="500.0" y="31" text-anchor="middle" class="ttl">sujitha@devops: ~</text>
+  <g transform="translate(0 6)">
+    <clipPath id="c0"><rect x="78" y="72" height="28" width="0">
+        <animate attributeName="width" values="0;0;81;81;0" keyTimes="0;0.0182;0.0432;0.97;1" dur="22.0s" repeatCount="indefinite"/></rect></clipPath>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.0182;0.0192;0.97;1" dur="22.0s" repeatCount="indefinite"/>
+      <text x="40" y="92" class="p">~$</text></g>
+    <text x="80" y="92" class="cmd" clip-path="url(#c0)">whoami</text>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.0591;0.0791;0.97;1" dur="22.0s" repeatCount="indefinite"/>
+      <text x="56" y="122" class="out">Sujitha S  —  Aspiring DevOps Engineer from Tamil Nadu, India</text></g>
+    <clipPath id="c2"><rect x="78" y="140" height="28" width="0">
+        <animate attributeName="width" values="0;0;238;238;0" keyTimes="0;0.0795;0.1364;0.97;1" dur="22.0s" repeatCount="indefinite"/></rect></clipPath>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.0795;0.0805;0.97;1" dur="22.0s" repeatCount="indefinite"/>
+      <text x="40" y="160" class="p">~$</text></g>
+    <text x="80" y="160" class="cmd" clip-path="url(#c2)">cat achievements.txt</text>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1523;0.1723;0.97;1" dur="22.0s" repeatCount="indefinite"/>
+      <text x="56" y="190" class="out"><tspan class="ok">✔ </tspan>Google Gemini Student Ambassador</text></g>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1727;0.1927;0.97;1" dur="22.0s" repeatCount="indefinite"/>
+      <text x="56" y="220" class="out"><tspan class="ok">✔ </tspan>Selected — AWS Student Builder Group</text></g>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1932;0.2132;0.97;1" dur="22.0s" repeatCount="indefinite"/>
+      <text x="56" y="250" class="out"><tspan class="ok">✔ </tspan>Oracle Certified · Agentic AI Foundations Associate</text></g>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2136;0.2336;0.97;1" dur="22.0s" repeatCount="indefinite"/>
+      <text x="56" y="280" class="out"><tspan class="ok">✔ </tspan>Hackathon builder with Team Infinity Loopers</text></g>
+    <clipPath id="c7"><rect x="78" y="298" height="28" width="0">
+        <animate attributeName="width" values="0;0;204;204;0" keyTimes="0;0.2341;0.2841;0.97;1" dur="22.0s" repeatCount="indefinite"/></rect></clipPath>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2341;0.2351;0.97;1" dur="22.0s" repeatCount="indefinite"/>
+      <text x="40" y="318" class="p">~$</text></g>
+    <text x="80" y="318" class="cmd" clip-path="url(#c7)">cat currently.txt</text>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3000;0.3200;0.97;1" dur="22.0s" repeatCount="indefinite"/>
+      <text x="56" y="348" class="out">Learning   CI/CD  →  Docker  →  Kubernetes  →  Terraform  →  AWS</text></g>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3205;0.3405;0.97;1" dur="22.0s" repeatCount="indefinite"/>
+      <text x="56" y="378" class="out">Logging every step in  devops-learning-journey</text></g>
+    <clipPath id="c10"><rect x="78" y="396" height="28" width="0">
+        <animate attributeName="width" values="0;0;126;126;0" keyTimes="0;0.3409;0.3750;0.97;1" dur="22.0s" repeatCount="indefinite"/></rect></clipPath>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3409;0.3419;0.97;1" dur="22.0s" repeatCount="indefinite"/>
+      <text x="40" y="416" class="p">~$</text></g>
+    <text x="80" y="416" class="cmd" clip-path="url(#c10)">echo $GOAL</text>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3909;0.4109;0.97;1" dur="22.0s" repeatCount="indefinite"/>
+      <text x="40" y="446" class="goal"><tspan class="arrow">❯ </tspan>Ship reliable systems as a DevOps Engineer — 2027</text></g>
+    <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.4114;0.4164;0.97;1" dur="22.0s" repeatCount="indefinite"/>
+      <text x="40" y="484" class="p">~$</text><rect x="80" y="468" width="11" height="20" fill="#0ea5e9" class="cur"/></g>
+  </g>
+</svg>
