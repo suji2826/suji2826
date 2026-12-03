@@ -14,7 +14,7 @@ DAYS = 31
 
 
 def fetch(user, token):
-    to = dt.datetime.utcnow().replace(microsecond=0)
+    to = dt.datetime.now(dt.timezone.utc).replace(microsecond=0, tzinfo=None)
     frm = to - dt.timedelta(days=DAYS + 1)
     query = """query($login:String!,$from:DateTime!,$to:DateTime!){
       user(login:$login){ contributionsCollection(from:$from,to:$to){
@@ -24,6 +24,8 @@ def fetch(user, token):
     req = urllib.request.Request("https://api.github.com/graphql", data=body, headers={
         "Authorization": f"bearer {token}", "Content-Type": "application/json", "User-Agent": "activity-graph"})
     data = json.load(urllib.request.urlopen(req))
+    if "errors" in data:
+        raise SystemExit(f"GraphQL error: {data['errors']}")
     days = [d for w in data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
             for d in w["contributionDays"]]
     return [(d["date"], d["contributionCount"]) for d in days][-DAYS:]
