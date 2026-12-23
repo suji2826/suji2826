@@ -52,9 +52,9 @@
       <text x="40" y="318" class="p">~$</text></g>
     <text x="80" y="318" class="cmd" clip-path="url(#c7)">cat currently.txt</text>
     <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3000;0.3200;0.97;1" dur="22.0s" repeatCount="indefinite"/>
-      <text x="56" y="348" class="out">Learning   CI/CD  →  Docker  →  Kubernetes  →  Terraform  →  AWS</text></g>
+      <text x="56" y="348" class="out">Learning   Docker  →  CI/CD  →  Kubernetes  →  Terraform  →  AWS</text></g>
     <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3205;0.3405;0.97;1" dur="22.0s" repeatCount="indefinite"/>
-      <text x="56" y="378" class="out">Logging every step in  devops-learning-journey</text></g>
+      <text x="56" y="378" class="out">Logging every step in  devops-practice-lab</text></g>
     <clipPath id="c10"><rect x="78" y="396" height="28" width="0">
         <animate attributeName="width" values="0;0;126;126;0" keyTimes="0;0.3409;0.3750;0.97;1" dur="22.0s" repeatCount="indefinite"/></rect></clipPath>
     <g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3409;0.3419;0.97;1" dur="22.0s" repeatCount="indefinite"/>

@@ -20,17 +20,19 @@
 <img src="./title-journey.svg" width="560" alt="DevOps Journey"/>
 
 <div align="center">
-<a href="https://github.com/suji2826/devops-learning-journey"><img src="./roadmap.svg" width="100%" alt="Roadmap: Linux, Bash, Git done — CI/CD in progress — Docker, Kubernetes, Terraform, AWS next"/></a>
+<a href="https://github.com/suji2826/devops-practice-lab"><img src="./roadmap.svg" width="100%" alt="Roadmap: Linux, Bash, Git done — Docker in progress — CI/CD, Kubernetes, Terraform, AWS next"/></a>
 </div>
 
 <img src="./title-projects.svg" width="560" alt="Featured Work"/>
 
+<!--PINNED:START-->
 <div align="center">
 <a href="https://github.com/suji2826?tab=repositories"><img src="./card-kadai-kural.svg" width="49%" alt="Kadai Kural"/></a>
 <a href="https://github.com/suji2826?tab=repositories"><img src="./card-krishimind.svg" width="49%" alt="KrishiMind"/></a>
 <a href="https://github.com/suji2826/s-frappe-helpdesk"><img src="./card-helpdesk.svg" width="49%" alt="Frappe Helpdesk"/></a>
 <a href="https://github.com/suji2826/devops-learning-journey"><img src="./card-devops-journey.svg" width="49%" alt="DevOps Learning Journey"/></a>
 </div>
+<!--PINNED:END-->
 
 <img src="./title-stack.svg" width="560" alt="Tech Stack"/>
 
