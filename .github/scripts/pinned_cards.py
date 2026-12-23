@@ -55,11 +55,14 @@ ICONS = {
            ".orb { animation: sp 9s linear infinite; } @keyframes sp { to { transform: rotate(360deg) } }"),
     "app": (f'<rect x="-16" y="-26" width="32" height="52" rx="7" fill="{B}"/><rect x="-11" y="-19" width="22" height="34" rx="2" fill="#fff"/><rect x="-7" y="-14" width="14" height="5" rx="2" fill="{S["300"]}" class="cur"/><circle cy="21" r="2.4" fill="#fff"/>',
             ".cur { animation: bl 1.4s ease-in-out infinite; } @keyframes bl { 50% { opacity: .2 } }"),
+    "data": ("".join(f'<rect x="{-24+i*12}" y="{-h}" width="8" height="{h}" rx="2" fill="{B if i%2==0 else S["300"]}" class="bar" style="animation-delay:{i*0.15:.2f}s" transform="translate(0 22)"/>' for i, h in enumerate((16, 30, 22, 40, 28))),
+             ".bar { transform-box: fill-box; transform-origin: bottom; animation: bh 1.6s ease-in-out infinite; } @keyframes bh { 50% { transform: translate(0px,22px) scaleY(.55) } }"),
     "code": (f'<circle r="24" fill="{B}"/><path d="M-8 -9 L-16 0 L-8 9 M8 -9 L16 0 L8 9 M3 -13 L-3 13" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>',
              ""),
 }
 AUTO = [(r"voice|speech|audio|kural|call", "voice"), (r"agent|multi-agent|krishi|farm", "agents"),
-        (r"helpdesk|ticket|support|frappe", "ticket"), (r"devops|linux|bash|shell|git|docker|lab|ci-?cd|kube|terraform|journey", "terminal"),
+        (r"helpdesk|ticket|support|frappe", "ticket"), (r"portfolio|github\.io|website|landing|resume", "web"),
+        (r"data|analysis|analytics|dashboard|numpy|pandas|weather", "data"), (r"devops|linux|bash|shell|git|docker|lab|ci-?cd|kube|terraform|journey", "terminal"),
         (r"android|mobile|app|kotlin|flutter", "app"), (r"portfolio|website|site|landing|resume", "web"),
         (r"ai|gpt|llm|ml|gemini|vision|nlp|predict", "ai")]
 

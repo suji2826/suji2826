@@ -2,7 +2,7 @@
 # Cards are built automatically from your PINNED repos (change pins on GitHub -> profile updates).
 # Add a repo here (by its exact repo name) only if you want custom text.
 # Fields (all optional): title, tag, description, chips (list), link, icon
-# icon: voice | agents | ticket | terminal | app | web | ai | code   (auto-picked if left out)
+# icon: voice | agents | ticket | terminal | app | web | ai | data | code   (auto-picked if left out)
 
 projects:
   s-frappe-helpdesk:
@@ -25,3 +25,25 @@ projects:
     description: Hands-on Git and GitHub practice — branching, merging and workflows.
     chips: [Git, GitHub]
     icon: terminal
+
+  Sujitha-portfolio.github.io:
+    title: Portfolio
+    tag: WEB · PERSONAL SITE
+    description: My personal portfolio — skills, projects, certifications and achievements.
+    chips: [HTML, CSS, JavaScript]
+    link: https://suji2826.github.io/Sujitha-portfolio.github.io/
+    icon: web
+
+  speech-recognition-python:
+    title: Speech Recognition
+    tag: PYTHON · VOICE AI
+    description: Python app that converts spoken audio into text in real time.
+    chips: [Python, Speech-to-Text]
+    icon: voice
+
+  weather-data-analysis:
+    title: Weather Data Analysis
+    tag: PYTHON · DATA ANALYSIS
+    description: Analyses weather data with Python and NumPy to find trends and insights.
+    chips: [Python, NumPy]
+    icon: data
