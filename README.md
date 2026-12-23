@@ -27,10 +27,12 @@
 
 <!--PINNED:START-->
 <div align="center">
-<a href="https://github.com/suji2826?tab=repositories"><img src="./card-kadai-kural.svg" width="49%" alt="Kadai Kural"/></a>
-<a href="https://github.com/suji2826?tab=repositories"><img src="./card-krishimind.svg" width="49%" alt="KrishiMind"/></a>
-<a href="https://github.com/suji2826/s-frappe-helpdesk"><img src="./card-helpdesk.svg" width="49%" alt="Frappe Helpdesk"/></a>
-<a href="https://github.com/suji2826/devops-learning-journey"><img src="./card-devops-journey.svg" width="49%" alt="DevOps Learning Journey"/></a>
+<a href="https://github.com/suji2826/devops-practice-lab"><img src="https://raw.githubusercontent.com/suji2826/suji2826/output/pinned-1.svg?v=43b442b2" width="49%" alt="DevOps Practice Lab"/></a>
+<a href="https://github.com/suji2826/git-github-learning"><img src="https://raw.githubusercontent.com/suji2826/suji2826/output/pinned-2.svg?v=43b442b2" width="49%" alt="Git &amp; GitHub Lab"/></a>
+<a href="https://github.com/suji2826/speech-recognition-python"><img src="https://raw.githubusercontent.com/suji2826/suji2826/output/pinned-3.svg?v=43b442b2" width="49%" alt="Speech Recognition Python"/></a>
+<a href="https://github.com/suji2826/Sujitha-portfolio.github.io"><img src="https://raw.githubusercontent.com/suji2826/suji2826/output/pinned-4.svg?v=43b442b2" width="49%" alt="Sujitha Portfolio.github.io"/></a>
+<a href="https://github.com/suji2826/s-frappe-helpdesk"><img src="https://raw.githubusercontent.com/suji2826/suji2826/output/pinned-5.svg?v=43b442b2" width="49%" alt="Frappe Helpdesk"/></a>
+<a href="https://github.com/suji2826/weather-data-analysis"><img src="https://raw.githubusercontent.com/suji2826/suji2826/output/pinned-6.svg?v=43b442b2" width="49%" alt="Weather Data Analysis"/></a>
 </div>
 <!--PINNED:END-->
 
